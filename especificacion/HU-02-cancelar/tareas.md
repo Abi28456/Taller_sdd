@@ -1,10 +1,10 @@
 # Tareas · HU-02 Cancelar una reserva
 
 ## Pruebas (`src/test/java/reservas/CancelarTest.java`)
-- [ ] Escribir prueba para CA-06 (cancelación válida, incluyendo exactamente 1 hora antes, laboratorio libre y límite liberado).
-- [ ] Escribir prueba para CA-07 (rechazo por cancelación tardía con menos de 1 hora de anticipación).
-- [ ] Escribir prueba para CA-08 (rechazo cuando otro estudiante intenta cancelar).
-- [ ] Escribir prueba para CA-09 (rechazo cuando la reserva no existe).
+- [x] Escribir prueba para CA-06 (cancelación válida, incluyendo exactamente 1 hora antes, laboratorio libre y límite liberado).
+- [x] Escribir prueba para CA-07 (rechazo por cancelación tardía con menos de 1 hora de anticipación).
+- [x] Escribir prueba para CA-08 (rechazo cuando otro estudiante intenta cancelar).
+- [x] Escribir prueba para CA-09 (rechazo cuando la reserva no existe).
 
 ## Implementación (`src/main/java/reservas/ServicioReservas.java`)
 - [ ] Implementar `cancelar(int idReserva, String estudiante, LocalDateTime ahora)` validando existencia (CA-09).
