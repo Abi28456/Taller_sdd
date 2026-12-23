@@ -7,7 +7,7 @@
 - [x] Escribir prueba para CA-09 (rechazo cuando la reserva no existe).
 
 ## Implementación (`src/main/java/reservas/ServicioReservas.java`)
-- [ ] Implementar `cancelar(int idReserva, String estudiante, LocalDateTime ahora)` validando existencia (CA-09).
-- [ ] Validar que solo quien hizo la reserva pueda cancelarla (CA-08).
-- [ ] Validar anticipación mínima de 1 hora sin usar `LocalDateTime.now()` (CA-07).
-- [ ] Eliminar la reserva activa para liberar el laboratorio y el límite del estudiante (CA-06).
+- [x] Implementar `cancelar(int idReserva, String estudiante, LocalDateTime ahora)` validando existencia (CA-09).
+- [x] Validar que solo quien hizo la reserva pueda cancelarla (CA-08).
+- [x] Validar anticipación mínima de 1 hora sin usar `LocalDateTime.now()` (CA-07).
+- [x] Eliminar la reserva activa para liberar el laboratorio y el límite del estudiante (CA-06).
